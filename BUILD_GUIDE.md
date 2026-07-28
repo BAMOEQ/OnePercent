@@ -196,3 +196,4 @@ npm test
 | 6 | Tests + polish | `npx expo install jest-expo jest --dev` |
 
 Me done talking. You go build. 🪨🔥
+kffk 
